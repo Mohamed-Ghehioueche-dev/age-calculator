@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <!-- Css -->
+    <link rel="stylesheet" href="style.css">
+  <!-- Javascript -->
+    <script src="script.js" defer></script> 
+  <!-- Icons --> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <!-- Title -->
+    <title>Frontend Mentor | Age calculator app</title>
+
+</head>
+<body>
+  <section>
+    <div class="container">
+
+      <div class="iputs">
+        <div class="date">
+          <p>Day</p>
+          <input type="number" id="day" placeholder="DD" oninput="if(this.value.length > 2) this.value = this.value.slice(0,2);"><br>
+          <small class="error"></small>
+        </div>
+
+        <div class="date">
+          <p>Month</p>
+          <input type="number" id="month" placeholder="MM" oninput="if(this.value.length > 2) this.value = this.value.slice(0,2);" ><br>
+          <small class="error"></small>
+        </div>
+
+        <div class="date">
+          <p>Year</p>
+          <input type="number" id="year" placeholder="YYYY" oninput="if(this.value.length > 4) this.value = this.value.slice(0,4);" ><br>
+          <small class="error"></small>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <div class="line"></div>
+        <button type="button" class="btn"><img src="assets/images/icon-arrow.svg" alt=""></button>
+      </div>
+
+      <div class="results">
+        <p><span class="years-res">-- </span>years</p>
+        <p><span class="months-res">-- </span>months</p>
+        <p><span class="days-res">-- </span>days</p>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
